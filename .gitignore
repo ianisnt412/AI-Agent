@@ -9,3 +9,7 @@ wheels/
 # Virtual environments
 .venv
 .env
+
+# Test Files
+calculator/lorem.txt
+calculator/pkg/morelorem.txt
